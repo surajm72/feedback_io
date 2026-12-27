@@ -1,0 +1,48 @@
+# Local environment configuration; keep example files with placeholder values.
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Operating system files.
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Local editor settings and temporary files.
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Dependencies and local environments.
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated output and caches.
+build/
+dist/
+out/
+.next/
+.nuxt/
+.cache/
+.turbo/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Test reports and coverage.
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+test-results/
+playwright-report/
+
+# Logs.
+*.log

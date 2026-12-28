@@ -1,11 +1,20 @@
 # feedback.io
 
-The feedback.io project repository.
+feedback.io helps people ask trusted friends and peers for candid, private
+feedback. People can invite someone they know or ask for a recommendation.
 
 ## Project status
 
-This repository is ready for initial development. The application stack, setup
-commands, and test commands will be documented here as they are introduced.
+The project is in planning, with two tracks running in parallel.
+
+- **[Paid MVP](docs/build-plan.md)** — launch a simple exchange in one
+  community and see whether people pay, respond and come back.
+- **[Character analysis](docs/character-feedback.md)** — design the richer
+  writing experience and test what it adds against the plain MVP.
+
+Both versions share the same network, payment flow and private inbox. The
+application stack, setup commands and test commands will be documented here
+as they are introduced.
 
 ## Getting started
 
